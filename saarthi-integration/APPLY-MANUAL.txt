@@ -1,0 +1,10 @@
+FAST APPLY
+
+1) Copy frontend/.env -> SAARTHI V1 root/.env
+2) Copy frontend/src/api/* -> SAARTHI V1/src/api/
+3) Copy backend/app/main.py -> SAARTHI MVPP/backend/app/main.py
+4) Start backend on :8000
+5) Start frontend
+6) Test the complete flow, not just /health.
+
+DO NOT overwrite the backend database, migrations, .env, or app/services.
